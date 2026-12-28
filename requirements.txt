@@ -1,0 +1,5 @@
+jupyter
+pandas>=2.2
+numpy
+matplotlib
+seaborn>=0.13
